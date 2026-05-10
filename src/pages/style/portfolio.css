@@ -1,0 +1,49 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.txtTol {
+    opacity: 0;
+    transition: 0.3s;
+    text-transform: capitalize;
+}
+
+
+a.btn-git:hover .txtTol {
+    opacity: 1;
+    color: #4c6c89;
+}
+
+.proj:hover .content-proj {
+    bottom: 0%;
+    opacity: 1;
+}
+
+.text-head {
+    -webkit-text-stroke: 1px #4c6c89;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: relative;
+    transition: 0.3s;
+    overflow: hidden;
+    width: fit-content;  
+    z-index: 10;  
+}
+
+.text-head::before {
+    content: "ALL WORKS";
+    position: absolute;
+    -webkit-text-stroke: 0;
+    -webkit-text-fill-color: #396690;
+    left: 0%;
+    transition: 0.3s;
+    z-index: -1;
+    transform: scale(0.95);
+}
+
+.text-head:hover::before {
+    transform: scale(1);
+}
