@@ -7,14 +7,14 @@ import { Container } from "../ui/Container";
 export function Navbar() {
   const { language, setLanguage, t } = useLanguage();
   const { theme, toggleTheme } = useTheme();
-  const links = [
-    ["home", t.nav.home],
-    ["projects", t.nav.projects],
-    ["skills", t.nav.skills],
-    ["hosting", "Systems"],
-    ["journey", t.nav.journey],
-    ["contact", t.nav.contact],
-  ];
+ const links = [
+  ["home", t.nav.home],
+  ["projects", t.nav.projects],
+  ["skills", t.nav.skills],
+  ["hosting", t.nav.hosting],
+  ["journey", t.nav.journey],
+  ["contact", t.nav.contact],
+];
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/75 backdrop-blur-2xl dark:border-white/10 dark:bg-slate-900/70">

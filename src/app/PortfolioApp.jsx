@@ -1,7 +1,7 @@
 import { Footer } from "../components/layout/Footer";
 import { Navbar } from "../components/layout/Navbar";
 import { Contact } from "../components/sections/Contact";
-import { FeaturedProject } from "../components/sections/FeaturedProject";
+import FeaturedProject from "../components/sections/FeaturedProject.jsx";
 import { Hero } from "../components/sections/Hero";
 import { Hosting } from "../components/sections/Hosting";
 import { Journey } from "../components/sections/Journey";
@@ -22,10 +22,10 @@ export function PortfolioApp() {
             <Hero />
             <FeaturedProject />
             <Skills />
+            <Projects />
             <Hosting />
             <Journey />
-            <Projects />
-            <Contact />
+            <Contact /> 
           </main>
           <Footer />
         </div>
